@@ -1,0 +1,29 @@
+:root {
+  --bg-color: #0f0f11;
+  --card-bg: #1a1a1e;
+  --text-primary: #ffffff;
+  --text-secondary: #9ca3af;
+  --accent-purple: #a855f7;
+  --border-color: #2e2e32;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+section {
+  scroll-margin-top: 80px;
+}

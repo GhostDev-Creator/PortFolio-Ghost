@@ -1,0 +1,63 @@
+/* LangSelector.module.css */
+
+.toggleContainer {
+  position: relative;
+  display: flex;
+  width: 160px;
+  background-color: #16161a;
+  border: 1px solid #26262b;
+  border-radius: 30px;
+  padding: 4px;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+.optionBtn {
+  position: relative;
+  flex: 1;
+  background: none;
+  border: none;
+  padding: 8px 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  color: #94a3b8;
+  z-index: 2;
+  transition: color 0.3s ease;
+  outline: none;
+}
+
+.active {
+  color: #ffffff;
+}
+
+.slider {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 4px;
+  width: calc(33.33% - 5.3px); 
+  background-color: #a855f7;
+  border-radius: 20px;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1;
+}
+
+.pt {
+  transform: translateX(3%);
+}
+
+.en {
+  transform: translateX(108%);
+}
+
+.fr {
+  transform: translateX(213%);
+}
+
+@media (max-width: 480px) {
+  .toggleContainer {
+    width: 140px;
+  }
+}

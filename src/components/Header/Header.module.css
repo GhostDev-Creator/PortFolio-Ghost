@@ -1,0 +1,90 @@
+.headerContainer {
+    text-align: center;
+    margin: 20px 0;
+    padding: 0 20px;
+    margin-bottom: 50px;
+    gap: 40px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu a {
+    position: relative;
+    text-decoration: none;
+    font-size: 14px;
+    color: var(--text-color);
+    transition: color 0.3s ease;
+}
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: var(--accent-purple);
+    transition: width 0.3s ease-in-out;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+.menu a:hover {
+    color: var(--accent-purple);
+}
+
+.logoSquare {
+    width: 45px;
+    height: 45px;
+    border-radius: 6px;
+}
+
+.label {
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.title {
+    font-size: clamp(32px, 8vw, 56px);
+    margin-bottom: 24px;
+}
+
+.gradientText {
+    color: var(--accent-purple);
+}
+
+.langSelector {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.activeLang {
+    color: var(--accent-purple);
+    font-weight: bold;
+    border-bottom: 2px solid var(--accent-purple);
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
